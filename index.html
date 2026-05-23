@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <main class="stage-wrap">
+    <div id="app"></div>
+    <div id="fallback">WebGL is unavailable on this browser/device.</div>
+  </main>
+  <nav class="page-nav" aria-label="Page navigation">
+    <a id="navPrev" class="nav-arrow" href="pages/page13.html" aria-label="Previous page">←</a>
+    <span class="nav-label">Page 1 / 13</span>
+    <a id="navNext" class="nav-arrow" href="pages/page2.html" aria-label="Next page">→</a>
+  </nav>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.166.1/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.166.1/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 11</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../styles/gallery.css" />
+  <link rel="stylesheet" href="../styles/pages/page11.css" />
+</head>
+<body>
+  <div id="wrapper">
+    <div class="bg"></div>
+
+    <svg id="hexSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="polygonGradient" cx="50%" cy="50%" r="70%" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#414141" />
+          <stop offset="100%" stop-color="black" />
+        </radialGradient>
+        <radialGradient id="transparentGradient" cx="50%" cy="50%" r="75%" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="rgb(29, 29, 29)" stop-opacity="0.4" />
+          <stop offset="100%" stop-color="rgb(29, 29, 29)" />
+        </radialGradient>
+      </defs>
+
+      <g id="hexs" fill="url(#polygonGradient)"></g>
+
+      <text id="startText" dy="8.5%" dx="5">Start</text>
+      <g id="restartGroup">
+        <polygon id="restartPolygon" points="0,0 0,0 0,0 0,0 0,0 0,0" />
+        <text id="restartText">Restart</text>
+      </g>
+      <circle id="redDot" cx="0" cy="0" r="3" fill="red"></circle>
+    </svg>
+  </div>
+
+  <nav class="page-nav" aria-label="Page navigation">
+    <a id="navPrev" class="nav-arrow" href="page10.html" aria-label="Previous page">←</a>
+    <span id="navLabel" class="nav-label">Page 11 / 12</span>
+    <a id="navNext" class="nav-arrow" href="page12.html" aria-label="Next page">→</a>
+  </nav>
+
+  <script type="module" src="../scripts/pages/page11.js"></script>
+</body>
+</html>
