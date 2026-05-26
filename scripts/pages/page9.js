@@ -5,7 +5,7 @@ const clockEl = document.querySelector('.clock');
 const powerBtn = document.getElementById('powerBtn');
 const tubeBaseEl = document.querySelector('.tube-base');
 
-const TOTAL_PAGES = 10;
+const TOTAL_PAGES = 13;
 const CURRENT_PAGE = 9;
 
 function pageFile(pageNumber) {

@@ -9,7 +9,7 @@ const navPrev = document.getElementById('navPrev');
 const navNext = document.getElementById('navNext');
 const navLabel = document.getElementById('navLabel');
 
-const TOTAL_PAGES = 10;
+const TOTAL_PAGES = 13;
 const CURRENT_PAGE = 4;
 
 function pageFile(pageNumber) {

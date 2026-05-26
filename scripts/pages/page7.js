@@ -1,10 +1,10 @@
 const IMAGE_SRCS = [
-  'https://assets.codepen.io/573855/demo-raw-01.webp',
-  'https://assets.codepen.io/573855/demo-raw-02.webp',
-  'https://assets.codepen.io/573855/demo-raw-03.webp',
-  'https://assets.codepen.io/573855/demo-raw-04.webp',
-  'https://assets.codepen.io/573855/demo-raw-05.webp',
-  'https://assets.codepen.io/573855/demo-raw-06.webp',
+  '../assets/demo-raw-01.webp',
+  '../assets/demo-raw-02.webp',
+  '../assets/demo-raw-03.webp',
+  '../assets/demo-raw-04.webp',
+  '../assets/demo-raw-05.webp',
+  '../assets/demo-raw-06.webp',
 ];
 
 const IMAGE_ASPECTS = [1, 1, 1, 1, 1, 1];
@@ -20,7 +20,7 @@ const navPrev = document.getElementById('navPrev');
 const navNext = document.getElementById('navNext');
 const navLabel = document.getElementById('navLabel');
 
-const TOTAL_PAGES = 10;
+const TOTAL_PAGES = 13;
 const CURRENT_PAGE = 7;
 
 function pageFile(pageNumber) {
